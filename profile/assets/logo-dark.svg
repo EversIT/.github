@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 50">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 50" role="img" aria-label="eversit">
   <defs>
-    <linearGradient id="sweep-d" x1="70" y1="0" x2="122" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#2E9EFF"/>
-      <stop offset="1" stop-color="#2E9EFF" stop-opacity="0.15"/>
-    </linearGradient>
+    <clipPath id="cut-d">
+      <rect x="0" y="13.5" width="200" height="25"/>
+      <rect x="115.4" y="3" width="17.6" height="35.5"/>
+    </clipPath>
   </defs>
-  <text font-family="ui-rounded, 'SF Pro Rounded', ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.5" y="35">
-    <tspan x="1" fill="#fcfcfc">evers</tspan><tspan fill="#2E9EFF">it</tspan>
-  </text>
-  <rect x="70" y="40" width="46" height="5" rx="2.5" fill="url(#sweep-d)" transform="rotate(-2 93 42.5)"/>
+  <path clip-path="url(#cut-d)" fill="none" stroke="#fcfcfc" stroke-width="6" stroke-linejoin="miter" stroke-miterlimit="8" d="M4 26H23A9.5 9.5 0 1 0 21.56 31.03M49.2 26H68.2A9.5 9.5 0 1 0 66.76 31.03M75.8 42.5V26.6A10.1 10.1 0 0 1 85.9 16.5H88.3M111.4 9.5V42.5M122.6 1V29.3A6.2 6.2 0 0 0 128.8 35.5H131M115.4 16.5H130.8"/>
+  <path clip-path="url(#cut-d)" fill="none" stroke="#fcfcfc" stroke-width="5.16" d="M103.54 19.51A5.67 4.96 0 1 0 98.15 26A5.67 4.96 0 1 1 92.76 32.49"/>
+  <path fill="#fcfcfc" d="M27.6 13.5H34.32L36.1 21.82L37.88 13.5H44.6L39.25 38.5H32.95Z"/>
+  <circle cx="111.4" cy="7.2" r="3.7" fill="#fcfcfc"/>
+  <path fill="#2E9EFF" d="M91.9 43.2H130.28C133.1 43.2 135.66 44.99 136.6 47.62L137 48.8H98.62C95.8 48.8 93.24 47.01 92.3 44.38Z"/>
 </svg>
