@@ -1,6 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
-  <rect x="6" y="6" width="6" height="28" rx="3" fill="#0485F7"/>
-  <rect x="6" y="6" width="26" height="6" rx="3" fill="#0485F7"/>
-  <rect x="6" y="17" width="20" height="6" rx="3" fill="#0485F7"/>
-  <rect x="6" y="28" width="26" height="6" rx="3" fill="#0485F7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <clipPath id="tile"><rect width="64" height="64" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="64" height="64" fill="#18181b"/>
+    <path d="M17.4 28.4H46.6A14.6 14.6 0 1 0 44.38 36.14" fill="none" stroke="#ffffff" stroke-width="8.4"/>
+    <path fill="#0485F7" d="M16 50.4H44.84C48.27 50.4 51.37 52.58 52.51 55.77L53 57.2H24.16C20.73 57.2 17.63 55.02 16.49 51.83Z"/>
+  </g>
 </svg>

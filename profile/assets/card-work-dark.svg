@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 292" width="640" height="292" role="img" aria-label="work: Work management you host yourself: boards, backlog, sprints, real-time issues, automations and an MCP server.">
+  <title>work</title>
+  <defs>
+    <radialGradient id="workdark-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(640 0) scale(360 240)">
+      <stop offset="0" stop-color="#2E9EFF" stop-opacity="0.19"/>
+      <stop offset="1" stop-color="#2E9EFF" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="workdark-frame"><rect width="640" height="292" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#workdark-frame)">
+    <rect width="640" height="292" fill="#121218"/>
+    <rect width="640" height="292" fill="url(#workdark-glow)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="639" height="291" rx="19.5" fill="none" stroke="#26262e"/>
+  <svg x="32" y="32" width="56" height="56" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="work-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0C66E4"/>
+      <stop offset="1" stop-color="#1D7AFC"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#work-g)"/>
+  <path d="M12 22l9.5 24 10.5-17 10.5 17L52 22" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+  <text x="104" y="60" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5" fill="#FAFAFA">work</text>
+  <text x="104" y="84" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#71717A">github.com/EversIT/work</text>
+  <text x="32" y="132" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#A1A1AA">Work management you host yourself: boards, backlog,</text>
+  <text x="32" y="158" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#A1A1AA">sprints, real-time issues, automations and an MCP server.</text>
+  <rect x="32" y="196" width="149" height="30" rx="15" fill="#2E9EFF" fill-opacity="0.1" stroke="#2E9EFF" stroke-opacity="0.3"/>
+    <text x="106.5" y="216" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#2E9EFF">Jira alternative</text>
+    <rect x="189" y="196" width="95" height="30" rx="15" fill="#2E9EFF" fill-opacity="0.1" stroke="#2E9EFF" stroke-opacity="0.3"/>
+    <text x="236.5" y="216" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#2E9EFF">Real-time</text>
+    <rect x="292" y="196" width="111" height="30" rx="15" fill="#2E9EFF" fill-opacity="0.1" stroke="#2E9EFF" stroke-opacity="0.3"/>
+    <text x="347.5" y="216" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#2E9EFF">Self-hosted</text>
+  <path d="M0 246H640" stroke="#26262e"/>
+  <circle cx="40" cy="269" r="6" fill="#DEA584"/>
+  <text x="54" y="274" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#A1A1AA">Rust</text>
+  <text x="140" y="274" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#71717A">MIT</text>
+  <text x="608" y="274" text-anchor="end" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#2E9EFF">View repository →</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 292" width="640" height="292" role="img" aria-label="quicport: Expose HTTP and TCP services behind NAT through a server you control – one small binary, QUIC with mutual TLS.">
+  <title>quicport</title>
+  <defs>
+    <radialGradient id="quicportdark-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(640 0) scale(360 240)">
+      <stop offset="0" stop-color="#2E9EFF" stop-opacity="0.19"/>
+      <stop offset="1" stop-color="#2E9EFF" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="quicportdark-frame"><rect width="640" height="292" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#quicportdark-frame)">
+    <rect width="640" height="292" fill="#121218"/>
+    <rect width="640" height="292" fill="url(#quicportdark-glow)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="639" height="291" rx="19.5" fill="none" stroke="#26262e"/>
+  <svg x="32" y="32" width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#2E9EFF"/>
+    <path d="M14 44V34a18 18 0 0 1 36 0v10" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <path d="M24 44V35a8 8 0 0 1 16 0v9" fill="none" stroke="#fff" stroke-opacity="0.55" stroke-width="5" stroke-linecap="round"/></svg>
+  <text x="104" y="60" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5" fill="#FAFAFA">quicport</text>
+  <text x="104" y="84" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#71717A">github.com/EversIT/quicport</text>
+  <text x="32" y="132" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#A1A1AA">Expose HTTP and TCP services behind NAT through a server</text>
+  <text x="32" y="158" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#A1A1AA">you control – one small binary, QUIC with mutual TLS.</text>
+  <rect x="32" y="196" width="172" height="30" rx="15" fill="#2E9EFF" fill-opacity="0.1" stroke="#2E9EFF" stroke-opacity="0.3"/>
+    <text x="118" y="216" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#2E9EFF">Self-hosted tunnels</text>
+    <rect x="212" y="196" width="111" height="30" rx="15" fill="#2E9EFF" fill-opacity="0.1" stroke="#2E9EFF" stroke-opacity="0.3"/>
+    <text x="267.5" y="216" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#2E9EFF">QUIC + mTLS</text>
+    <rect x="331" y="196" width="111" height="30" rx="15" fill="#2E9EFF" fill-opacity="0.1" stroke="#2E9EFF" stroke-opacity="0.3"/>
+    <text x="386.5" y="216" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#2E9EFF">No database</text>
+  <path d="M0 246H640" stroke="#26262e"/>
+  <circle cx="40" cy="269" r="6" fill="#DEA584"/>
+  <text x="54" y="274" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#A1A1AA">Rust</text>
+  <text x="140" y="274" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#71717A">AGPL-3.0</text>
+  <text x="608" y="274" text-anchor="end" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#2E9EFF">View repository →</text>
+</svg>
