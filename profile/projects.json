@@ -1,0 +1,15 @@
+{
+  "$comment": "Optional settings for scripts/generate-projects.mjs. Per project: order (lower first), icon (path in the repository, default .github/logo.svg), description and chips (override the repository's description and topics). hidden: repositories to leave out.",
+  "hidden": [],
+  "projects": {
+    "work": {
+      "order": 1,
+      "icon": "apps/docs/src/public/logo.svg",
+      "chips": ["Jira alternative", "Real-time", "Self-hosted"]
+    },
+    "quicport": {
+      "order": 2,
+      "chips": ["Self-hosted tunnels", "QUIC + mTLS", "ngrok alternative"]
+    }
+  }
+}

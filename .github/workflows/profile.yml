@@ -1,0 +1,49 @@
+name: Update profile projects
+
+# Regenerates the project cards in profile/README.md from the public
+# repositories (scripts/generate-projects.mjs). Runs daily, by hand, when the
+# generator changes, and when another repository sends a `project-updated`
+# repository_dispatch (e.g. after a release).
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+  repository_dispatch:
+    types: [project-updated]
+  push:
+    branches: [main]
+    paths:
+      - scripts/generate-projects.mjs
+      - profile/projects.json
+      - .github/workflows/profile.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-projects
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate project cards
+        run: node scripts/generate-projects.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit changes
+        run: |
+          if git diff --quiet && [ -z "$(git status --porcelain)" ]; then
+            echo "Project cards are up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile
+          git commit -m "chore: update the project cards"
+          git push
