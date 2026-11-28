@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 50">
+  <defs>
+    <linearGradient id="sweep-d" x1="70" y1="0" x2="122" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2E9EFF"/>
+      <stop offset="1" stop-color="#2E9EFF" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <text font-family="ui-rounded, 'SF Pro Rounded', ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.5" y="35">
+    <tspan x="1" fill="#fcfcfc">evers</tspan><tspan fill="#2E9EFF">it</tspan>
+  </text>
+  <rect x="70" y="40" width="46" height="5" rx="2.5" fill="url(#sweep-d)" transform="rotate(-2 93 42.5)"/>
+</svg>
