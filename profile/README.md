@@ -106,7 +106,7 @@ Every project here is free and stays free. If you like what we build, this is ho
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/logo-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/logo-light.svg">
-      <img alt="eversit" src="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/logo-dark.png" width="120">
+      <img alt="eversit" src="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/logo-dark.png" width="136">
     </picture>
   </a>
   <br>
