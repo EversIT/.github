@@ -12,11 +12,16 @@
 import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import sharp from 'sharp';
 
 const ORG = process.env.GITHUB_ORG || 'EversIT';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const README = join(ROOT, 'profile', 'README.md');
 const ASSETS = join(ROOT, 'profile', 'assets', 'projects');
+// Absolute URLs: the GitHub mobile app resolves neither relative image paths
+// nor <picture> sources in the org profile, and does not render SVG. Its
+// <img> fallback therefore points at a PNG; browsers use the SVG sources.
+const RAW = `https://raw.githubusercontent.com/${ORG}/.github/main/profile/assets/projects`;
 const START = '<!-- projects:start -->';
 const END = '<!-- projects:end -->';
 
@@ -229,9 +234,9 @@ function cell(p) {
   return `    <td width="50%" valign="top">
       <a href="${p.url}">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/${p.name}-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/${p.name}-light.svg">
-          <img alt="${esc(p.name)} – ${esc(p.description)}" src="./assets/projects/${p.name}-dark.svg" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="${RAW}/${p.name}-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="${RAW}/${p.name}-light.svg">
+          <img alt="${esc(p.name)} – ${esc(p.description)}" src="${RAW}/${p.name}-dark.png" width="100%">
         </picture>
       </a>
       <p>
@@ -262,6 +267,10 @@ for (const p of projects) {
   for (const mode of Object.keys(THEMES)) {
     const svg = card(p, mode).replace(/\d+\.\d{3,}/g, (m) => String(+(+m).toFixed(2)));
     writeFileSync(join(ASSETS, `${p.name}-${mode}.svg`), svg);
+    // PNG at 2x for the mobile app (sharp is installed by the workflow).
+    await sharp(Buffer.from(svg), { density: 144 })
+      .png({ compressionLevel: 9 })
+      .toFile(join(ASSETS, `${p.name}-${mode}.png`));
   }
 }
 const readme = readFileSync(README, 'utf8');
