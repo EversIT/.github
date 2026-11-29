@@ -1,8 +1,8 @@
 <a href="https://github.com/EversIT">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img alt="eversit – open source tools, built in the open" src="./assets/banner-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/banner-light.svg">
+    <img alt="eversit – open source tools, built in the open" src="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/banner-dark.png" width="100%">
   </picture>
 </a>
 
@@ -27,9 +27,9 @@
     <td width="50%" valign="top">
       <a href="https://github.com/EversIT/work">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/work-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/work-light.svg">
-          <img alt="work – Work management you host yourself: boards, backlog, sprints, real-time issues, automations and an MCP server." src="./assets/projects/work-dark.svg" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/projects/work-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/projects/work-light.svg">
+          <img alt="work – Work management you host yourself: boards, backlog, sprints, real-time issues, automations and an MCP server." src="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/projects/work-dark.png" width="100%">
         </picture>
       </a>
       <p>
@@ -41,9 +41,9 @@
     <td width="50%" valign="top">
       <a href="https://github.com/EversIT/quicport">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/quicport-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/quicport-light.svg">
-          <img alt="quicport – Expose HTTP and TCP services behind NAT through a server you control – one small binary, QUIC with mutual TLS." src="./assets/projects/quicport-dark.svg" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/projects/quicport-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/projects/quicport-light.svg">
+          <img alt="quicport – Expose HTTP and TCP services behind NAT through a server you control – one small binary, QUIC with mutual TLS." src="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/projects/quicport-dark.png" width="100%">
         </picture>
       </a>
       <p>
@@ -104,9 +104,9 @@ Every project here is free and stays free. If you like what we build, this is ho
 <p align="center">
   <a href="https://eversit.de?utm_source=githuborgprofile">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/logo-light.svg">
-      <img alt="eversit" src="./assets/logo-dark.svg" width="120">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/logo-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/logo-light.svg">
+      <img alt="eversit" src="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/logo-dark.png" width="120">
     </picture>
   </a>
   <br>

@@ -15,6 +15,7 @@ on:
     paths:
       - scripts/generate-projects.mjs
       - profile/projects.json
+      - package.json
       - .github/workflows/profile.yml
 
 permissions:
@@ -32,6 +33,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      # Inter for the card text, so the PNGs match the SVGs in the browser.
+      - name: Install fonts
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter fonts-jetbrains-mono
+      - run: npm ci
       - name: Generate project cards
         run: node scripts/generate-projects.mjs
         env:
