@@ -53,6 +53,34 @@
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/EversIT/work-marketplace-example">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/projects/work-marketplace-example-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/projects/work-marketplace-example-light.svg">
+          <img alt="work-marketplace-example – An example app repository for work to copy: two apps, build, verify and release workflow" src="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/projects/work-marketplace-example-dark.png" width="100%">
+        </picture>
+      </a>
+      <p>
+        <a href="https://github.com/EversIT/work-marketplace-example/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/EversIT/work-marketplace-example?style=flat-square&labelColor=0B0B0F&color=2E9EFF&logo=github"></a>
+        <a href="https://github.com/EversIT/work-marketplace-example/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/EversIT/work-marketplace-example?style=flat-square&labelColor=0B0B0F&color=2E9EFF"></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/EversIT/work-extension-sdk">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/projects/work-extension-sdk-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/projects/work-extension-sdk-light.svg">
+          <img alt="work-extension-sdk – Manifest, repository and signing formats, bridge and WIT interface for apps of work" src="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/projects/work-extension-sdk-dark.png" width="100%">
+        </picture>
+      </a>
+      <p>
+        <a href="https://github.com/EversIT/work-extension-sdk/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/EversIT/work-extension-sdk?style=flat-square&labelColor=0B0B0F&color=2E9EFF&logo=github"></a>
+        <a href="https://github.com/EversIT/work-extension-sdk/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/EversIT/work-extension-sdk?style=flat-square&labelColor=0B0B0F&color=2E9EFF"></a>
+      </p>
+    </td>
+  </tr>
 </table>
 <!-- projects:end -->
 
