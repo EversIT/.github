@@ -1,7 +1,7 @@
 <a href="https://github.com/EversIT">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/banner-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/banner-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/banner-light.png">
     <img alt="eversit – open source tools, built in the open" src="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/banner-dark.png" width="100%">
   </picture>
 </a>
@@ -132,8 +132,8 @@ Every project here is free and stays free. If you like what we build, this is ho
 <p align="center">
   <a href="https://eversit.de?utm_source=githuborgprofile">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/logo-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/logo-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/logo-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/logo-light.png">
       <img alt="eversit" src="https://raw.githubusercontent.com/EversIT/.github/main/profile/assets/logo-dark.png" width="136">
     </picture>
   </a>
